@@ -15,6 +15,7 @@ Construyo productos de software completos y los pongo en producción: app móvil
 - **Optimización y cómputo evolutivo:** evolución diferencial y búsqueda multiobjetivo, por mencionar algunos.
 - **Hardware, IoT y sistemas embebidos:** proyectos STEM y diseño de circuitos y hardware digital con Verilog.
 - **Robótica:** planeación de rutas para robots móviles y vehículos autónomos.
+- **Analítica industrial y mantenimiento predictivo:** detección de anomalías, estimación de vida útil restante de componentes, KPIs de planta (OEE), reportes automáticos de turno y un asistente de mantenimiento. Caso de estudio con datos simulados, documentado en GitHub con lo que funcionó y lo que no.
 
 ## 🔬 Intereses de investigación
 
